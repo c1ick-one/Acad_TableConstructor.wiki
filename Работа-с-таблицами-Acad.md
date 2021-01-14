@@ -2,14 +2,14 @@
 https://through-the-interface.typepad.com/through_the_interface/2007/06/creating_an_aut.html
 
 
-***
-`using Autodesk.AutoCAD.ApplicationServices;
+`
+using Autodesk.AutoCAD.ApplicationServices;
 using Autodesk.AutoCAD.DatabaseServices;
 using Autodesk.AutoCAD.EditorInput;
 using Autodesk.AutoCAD.Geometry;
 using Autodesk.AutoCAD.Runtime;
 `
-`
+
 namespace TableCreation
 {
   public class Commands
@@ -84,4 +84,4 @@ namespace TableCreation
       }
     }
   }
-}`
+}
