@@ -1,9 +1,15 @@
+
 Примеры:
+Создание и редактирование стилей: 
 https://through-the-interface.typepad.com/through_the_interface/2007/06/creating_an_aut.html
 https://www.keanw.com/2009/01/more-fun-with-autocad-tables-and-their-styles-using-net.html
+Добавление колонки:
+https://www.keanw.com/2015/07/adding-a-new-column-to-an-existing-autocad-table-using-net.html
 
+Вставка блока:
+https://www.keanw.com/2015/07/creating-a-table-of-autocad-blocks-using-net.html
 
-
+Разбор:
 ----
 using Autodesk.AutoCAD.ApplicationServices;
 using Autodesk.AutoCAD.DatabaseServices;
