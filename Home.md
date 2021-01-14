@@ -1,3 +1,4 @@
 Мозговой штурм: https://docs.google.com/document/d/1LuKgC4DNxy2vPqpV9GSvHOWtnhV83DLWREcE32vWSdI/edit#
+Miro:https://miro.com/welcomeonboard/aslc8ufG8f9OjyKaGvg1Bu67GlGSJDA7gRgh6wcAovL7Xoln7bkmTcleQIe3RxXB
 
 Что делаем: Автоматический подсчет спецификации с выгрузкой в эксель Централизованная номенклатура Облако Подсчет по зонам Спецификация по атрибутам Конфигураци вида спецификации Спецификация по нескольким файлам Спецификация по подшивке
